@@ -1,0 +1,349 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(#ffe6f0, #fff0f5);
+  font-family: 'Segoe UI', sans-serif;
+  overflow: hidden;
+  position: relative;
+  height: 100vh;
+}
+
+.container {
+  position: relative;
+  max-width: 500px;
+  /* margin: auto; */
+  background: white;
+  border-radius: 20px;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  z-index: 2;
+  margin-top: 60px;
+  width: 90%;
+  margin: 60px auto 0;
+}
+
+.gf-name {
+  font-size: 28px;
+  color: #ff4d6d;
+}
+
+.gif-box {
+  width: 100%;
+  max-width: 250px;
+  height: 250px;
+  margin: 15px auto;
+  background-size: cover;
+  background-position: center;
+  border-radius: 15px;
+}
+
+
+.question {
+  font-size: 20px;
+  color: #444;
+  margin-bottom: 20px;
+}
+
+.btn-group button {
+  background: linear-gradient(to right, #ff6b81, #ff94a6);
+  color: white;
+  padding: 10px 20px;
+  margin: 10px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: transform 0.3s ease;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.15);
+  position: relative;
+}
+
+.btn-group button:hover {
+  transform: scale(1.05);
+}
+
+.response {
+  margin-top: 20px;
+}
+.final-msg {
+  font-size: 18px;
+  color: #ff2f70;
+  margin-bottom: 10px;
+}
+.final-gif {
+  width: 120px;
+  border-radius: 12px;
+}
+
+
+/* Hide elements initially */
+.hidden {
+  display: none;
+}
+
+
+/* Emoji rain */
+.emoji-rain {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.emoji {
+  position: absolute;
+  font-size: 24px;
+  animation: fall 4s linear infinite;
+}
+
+@keyframes fall {
+  0% { transform: translateY(-100px); opacity: 1; }
+  100% { transform: translateY(100vh); opacity: 0; }
+}
+
+
+.final-gif {
+  width: 120px;
+  border-radius: 12px;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+
+@keyframes rainbow {
+  0% { background: #ffc0cb; }
+  25% { background: #ffaad4; }
+  50% { background: #ffd1dc; }
+  75% { background: #ffbbe1; }
+  100% { background: #ffc0cb; }
+}
+
+body.rainbow-bg {
+  animation: rainbow 3s ease-in-out infinite;
+}
+
+
+.heart-container {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  z-index: 1000;
+}
+
+.heart {
+  position: absolute;
+  font-size: 24px;
+  animation: floatUp 2s ease-out forwards;
+  opacity: 0.8;
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translate(0, 0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(calc(-50px + 100px * random()), -200px) scale(1.5);
+    opacity: 0;
+  }
+}
+
+.gift-btn-box {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.gift-btn {
+  padding: 12px 25px;
+  font-size: 18px;
+  background: linear-gradient(to right, #ff99bb, #ffc0cb);
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  color: white;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.gift-btn:hover {
+  transform: scale(1.05);
+}
+
+.gift-section {
+  text-align: center;
+  margin-top: 20px;
+  animation: fadeIn 1s ease;
+}
+
+.gift-title {
+  color: #ff4d88;
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.gift-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.gift-card {
+  background: #fff0f5;
+  border: 2px dashed #ff99bb;
+  padding: 15px 20px;
+  border-radius: 15px;
+  font-size: 16px;
+  color: #ff2f70;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+  width: 200px;
+  transition: transform 0.3s;
+}
+.gift-card:hover {
+  transform: scale(1.05);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.miss-you-box {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.miss-you-btn {
+  background-color: #ffb6c1;
+  border: none;
+  border-radius: 25px;
+  padding: 12px 24px;
+  font-size: 18px;
+  cursor: pointer;
+  color: #fff;
+  box-shadow: 0 0 10px rgba(255, 182, 193, 0.6);
+  transition: all 0.3s ease;
+}
+
+.miss-you-btn:hover {
+  background-color: #ff69b4;
+  transform: scale(1.1);
+}
+
+.music-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #fff;
+  border-radius: 50%;
+  border: none;
+  padding: 10px;
+  font-size: 20px;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.game-btn-box, .gift-btn-box {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.game-btn {
+  padding: 12px 25px;
+  font-size: 18px;
+  border-radius: 25px;
+  background-color: #ff69b4;
+  color: white;
+  border: none;
+  cursor: pointer;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+.heart-game {
+  position: fixed;
+  inset: 0;
+  background: rgba(255, 240, 245, 0.95);
+  z-index: 9998;
+  overflow: hidden;
+  text-align: center;
+  padding-top: 50px;
+}
+
+.heart {
+  position: absolute;
+  top: 0;
+  width: 40px;
+  height: 40px;
+  background-image: url('https://emojiapi.dev/api/v1/1f497/64.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  cursor: pointer;
+  animation: floatHeart 4s linear forwards;
+  font-size: 2rem;
+  z-index: 1000;
+}
+
+
+@keyframes floatHeart {
+  0% { transform: translateY(100vh); opacity: 1; }
+  100% { transform: translateY(-10vh); opacity: 0; }
+}
+
+.score-display {
+  font-size: 24px;
+  color: #e91e63;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.game-result {
+  text-align: center;
+  font-size: 1.5rem;
+  margin-top: 20px;
+  padding: 15px;
+  background: #fff0f5;
+  border: 2px solid #ff69b4;
+  border-radius: 15px;
+  box-shadow: 0 0 10px #ffb6c1;
+  color: #c71585;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.heart {
+  position: absolute;
+  top: 0;
+  font-size: 2rem;
+  animation: fall 4s linear forwards;
+  cursor: pointer;
+  z-index: 1000;
+}
+
+@keyframes fall {
+  0% {
+    top: 0;
+    opacity: 1;
+  }
+  100% {
+    top: 100vh;
+    opacity: 0.8;
+  }
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mujhse Naraz?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="emoji-rain"></div>
+
+    <div class="container">
+        <h1 class="gf-name">Meri Pyaari Tanu 💖</h1>
+        <div class="gif-box" id="gifBox"></div>
+        <div class="question" id="question">Maan jao na</div>
+        <div class="btn-group">
+            <button onclick="handleYes()">OK</button>
+            <button onclick="handleNo()">No</button>
+        </div>
+        <div class="response hidden" id="response">
+            <div class="final-msg">😍 Meri jaan, thank you for forgiving me... I know you love me very much 😘... I can’t imagine a day without your
+                smile... I love you so much ❤️</div>
+            <img src="lovekiss.gif" class="final-gif" />
+        </div>
+
+        <div class="gift-section hidden" id="giftSection">
+            <h2 class="gift-title">Your Special Gift Coupons 🎁</h2>
+            <div class="gift-cards">
+                <div class="gift-card">🍫 1 Free Chocolate Treat</div>
+                <div class="gift-card">🤗 Unlimited Hugs Coupon</div>
+                <div class="gift-card">📞 Late Night Call, No Excuses</div>
+            </div>
+        </div>
+
+        <div class="gift-btn-box hidden" id="giftBtnBox">
+            <button class="gift-btn" onclick="showGifts()">Claim Your Gift Coupons 💝</button>
+        </div>
+
+        <div class="game-btn-box hidden" id="gameBtnBox">
+            <button class="game-btn" onclick="startHeartGame()">Start Mini Game 💓</button>
+        </div>
+
+        <div id="heartGame" class="heart-game hidden">
+            <h3 class="score-display">Hearts Collected: <span id="heartScore">0</span></h3>
+        </div>
+
+        <div id="gameResult" class="game-result hidden"></div>
+
+
+
+
+        <div class="miss-you-box hidden" id="missYouBox">
+            <button class="miss-you-btn" onclick="playMissYou()">🥺 I Miss You</button>
+        </div>
+
+        <audio id="missYouAudio" src="missyou.mp3"></audio>
+
+        <audio id="bgMusic" autoplay loop>
+            <source src="saiyaarasong.mp3" type="audio/mpeg" />
+            Your browser does not support the audio element.
+        </audio>
+        <button onclick="toggleMusic()" class="music-btn">🔊</button>
+
+
+    </div>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</body>
+
+</html>
